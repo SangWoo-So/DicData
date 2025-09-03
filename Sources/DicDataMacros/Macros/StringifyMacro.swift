@@ -1,3 +1,10 @@
+//
+//  StringifyMacro.swift
+//  DicData
+//
+//  Created by SangWoo So on 8/6/25.
+//
+
 import SwiftCompilerPlugin
 import SwiftSyntax
 import SwiftSyntaxBuilder
@@ -23,11 +30,4 @@ public struct StringifyMacro: ExpressionMacro {
 
         return "(\(argument), \(literal: argument.description))"
     }
-}
-
-@main
-struct DicDataPlugin: CompilerPlugin {
-    let providingMacros: [Macro.Type] = [
-        StringifyMacro.self,
-    ]
 }
