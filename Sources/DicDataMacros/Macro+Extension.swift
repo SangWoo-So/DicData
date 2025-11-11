@@ -61,7 +61,7 @@ extension VariableDeclSyntax {
         }
         let optional_mark:String = {
             if let type = patternBinding.typeAnnotation?.type {
-                type.description
+//                type.description
                 if type.is(OptionalTypeSyntax.self) {
                     return "?"
                 }

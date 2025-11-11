@@ -30,8 +30,7 @@ public struct DicDataSubMacro : MemberMacro {
         
         let isClass = declaration.is(ClassDeclSyntax.self)
         
-        
-        let hasInitializer = declaration.hasInitFunction
+//        let hasInitializer = declaration.hasInitFunction
         
         // [Default init value set]
         let arr_property = declaration.getProperties()
